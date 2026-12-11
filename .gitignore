@@ -1,0 +1,37 @@
+# Build output
+/target/
+
+# Never commit game files or anything extracted from them.
+*.exe
+*.dll
+*.rfile
+*.db
+*.clip
+*.dds
+*.sample.*
+*.texture.*
+*.level.*
+base/
+steam_settings/
+*.gzf
+*.rep/
+*.sav
+save_*
+
+# AI assistant config and memory stays local, never committed.
+.claude/
+.agents/
+CLAUDE.md
+CLAUDE.local.md
+AGENTS.md
+GEMINI.md
+.gemini/
+.cursor/
+.cursorrules
+.github/copilot-instructions.md
+.aider*
+.codex/
+.windsurf/
+.windsurfrules
+.clinerules
+.continue/

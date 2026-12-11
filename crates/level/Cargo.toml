@@ -1,0 +1,10 @@
+[package]
+name = "uk-level"
+description = "Read and write Underkeep level files"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+dft.workspace = true
