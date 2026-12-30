@@ -2,6 +2,9 @@
 
 A map editor for **Underkeep**, so players can build their own dungeons and adventures.
 
+**Questions, ideas, or just retro RPG talk?** Join the Discord server
+[Disassemble Your Party](https://discord.gg/EWZm3q2znf).
+
 **Status: early groundwork.** There is no editor window yet. What exists today:
 
 - `uk-level`, a Rust library that reads the game's level files and writes them back unchanged, byte for byte (all
